@@ -6,7 +6,7 @@
 <br><br><br>
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfNzcg/MDAxNTAxNjQ5NDg1Njk1.iF9tMYqG7MvrJuIxylGZ8x9vEgwJEd_jY-e_wIlaJ5og.Sbe0jf76pbgtRMvzid4AsgxiZJu91bBvoYSwklEEFCsg.JPEG.gusdn1460/K-010.jpg?type=w740)
-휴식, 걷기, 달리기를 구분하기 위해 x,y,z 가속도 센서 값을 에너지 값으로 환산하고 Heuristic 방식을 통해 임계치를 설정했습니다. 가공된 데이터로 이루어진 진폭 값들의 평균을 기준으로 휴식은 0 ~ 300, 걷기는 300 ~ 600, 달리기는 680 ~ 1300 정도의 범위로 데이터가 군집했습니다. 세가지 기본 동작은 에너지 값으로 분류하였고 자전거와 계단 오르내리기는 x,y,z 가속도 센서 값들의 변화를 하나씩 비교하여 구분했습니다. 
+휴식, 걷기, 달리기를 구분하기 위해 x,y,z 가속도 센서 값을 에너지 값으로 환산하고 Heuristic 방식을 통해 임계치를 설정했습니다. 가공된 데이터로 이루어진 진폭 값들의 평균을 기준으로 휴식은 0 ~ 300, 걷기는 300 ~ 600, 달리기는 680 ~ 1300 정도의 범위로 데이터가 군집했습니다. 세가지 기본 동작은 에너지 값으로 분류하였고 자전거와 계단 오르내리기는 x,y,z 가속도 센서 값들의 변화를 세분화하여 비교했습니다. 
 <br><br><br>
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMjA0/MDAxNTAxNjQzNjAyMzgz.H1e3qdF8_9X__BDkaCatmmzjKwYEpkqov5wB-flNyYAg.TExEyosblUHIY8W_SNNYhC8tS5CnfSjO5OAN06_G-vEg.JPEG.gusdn1460/K-005.jpg?type=w740)
