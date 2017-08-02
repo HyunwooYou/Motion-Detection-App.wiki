@@ -1,5 +1,5 @@
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMTc5/MDAxNTAxNjQzNjAxNTU0.2hMu67-8rY_Wlw1vk0sj2xcWzZSltm_P6qG5dYi7luEg.pGa9Nvdp4o9XVND1Mis3jzGlv9D0bS5iCB8uD_3YeVIg.JPEG.gusdn1460/K-001.jpg?type=w740)
-Null
+사용자가 휴대폰을 호주머니에 넣은 상태로 움직일 때 움직임별로 x,y,z 가속도 값이 다르게 측정되는 것을 보여주는 그래프입니다. 휴식, 걷기를 비교했을 때 그래프의 진폭 값이 다름을 파악했습니다. x,y,z 가속도 센서 값들로 구성된 그래프 분석에 주안점을 두고 동작을 분류했습니다. 휴식, 걷기, 달리기, 계단 오르내리기, 자전거 동작을 감지했습니다. 
 <br><br><br>
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMjM5/MDAxNTAxNjQzNjAxNzcw.HMcwbx-41xHjlicFqzEZzWWPLzI99hIs1Rg-73gHZOsg.iuumV7MD7QG8eZ6u2jekT-u3oV3rOgT1EfPV8gd7NGcg.JPEG.gusdn1460/K-002.jpg?type=w740)
