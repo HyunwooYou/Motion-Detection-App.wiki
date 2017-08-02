@@ -9,7 +9,7 @@
 4. 실험 환경 
     - 실내/실외 환경에서 직접 실험 
 
-![](http://postfiles2.naver.net/MjAxNzA0MTdfOTYg/MDAxNDkyNDA5MDU2ODQw.v10lSjM-sdOI5FWNcJYx4cAcdtFQd0dyxfmIJ9KQ_qUg.kk7b7aHYfXgOxhdd4FNby9wtmSzlbIwnWlKbOXbkArIg.PNG.rmard/3333333333.PNG?type=w2)
+![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMjEy/MDAxNTAxNjQwNTgzNzM2.L-vxTLvW-mLI8KcTthfisWC-DUFUiNjCdyW42CGqqlEg.CBZPmRXKgOszuWEKMiWDOYl390J6r8_13xN_eH7rEWsg.JPEG.gusdn1460/CdohIY1UAAQUiFA.jpg?type=w740)
 
 <br>
 
