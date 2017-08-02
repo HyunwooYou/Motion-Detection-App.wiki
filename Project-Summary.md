@@ -17,10 +17,10 @@
 <br><br><br>
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMzAg/MDAxNTAxNjQzNjAwODM0.pWWiXSGXhakRejnKdOqWBG6kfXDXfpPX8QtglQyU3qgg.C7mOqMxgm1T8GCfGDB1Z_9-2YC98adGEuhVjVYyRZXsg.JPEG.gusdn1460/K-007.jpg?type=w740)
-Null
 <br><br><br>
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMTMw/MDAxNTAxNjQzNjAxMTEy.g6Y5RM2dcaiB_n1PHt1CvCpaAKTLocaZMdkuS0UZLp0g.c1dBJQL66cTAkcU0KmeSERq8NmHVmO-g-U7cpSYX82Yg.JPEG.gusdn1460/K-008.jpg?type=w740)
+내부에서는 가천대학교 전자정보도서관 앞에 위치한 건물 내부에서 데모영상을 제작하여 테스팅을 진행했습니다. 테스팅의 다양성을 표현하기 위해서 외부에서는 핸디소프트 출퇴근 시간에 모든 동작을 이동중에 측정하였습니다. 
 <br><br><br>
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfNSAg/MDAxNTAxNjQzNjAxMzQ4.n9rrBMM4yNgGZRhGLWJ6A3iG7_tymd8i4iavb0P7XVUg.48Cb09f8v5hAoyV1U6fzw5JD40hMCYSEHBERPNVYqsog.JPEG.gusdn1460/K-009.jpg?type=w740)
