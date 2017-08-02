@@ -40,5 +40,3 @@ Null
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfNSAg/MDAxNTAxNjQzNjAxMzQ4.n9rrBMM4yNgGZRhGLWJ6A3iG7_tymd8i4iavb0P7XVUg.48Cb09f8v5hAoyV1U6fzw5JD40hMCYSEHBERPNVYqsog.JPEG.gusdn1460/K-009.jpg?type=w740)
 <br>
-Null
-<br><br> 
