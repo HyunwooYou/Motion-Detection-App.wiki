@@ -9,7 +9,6 @@ Null
 <br><br> 
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMTUz/MDAxNTAxNjQzNjAxOTUx.aPCWijMExhXBNscyKb-pG6S6AmeCopJ2iRXvhB1kxKsg.u2d5wfRlmwKwi7o4y6GnAquTb7d0YCJ75NmbEdBtEpog.JPEG.gusdn1460/K-003.jpg?type=w740)
-<br>
 Null
 <br><br> 
 
