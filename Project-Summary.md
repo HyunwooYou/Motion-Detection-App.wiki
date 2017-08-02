@@ -10,11 +10,10 @@
 <br><br><br>
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMjA0/MDAxNTAxNjQzNjAyMzgz.H1e3qdF8_9X__BDkaCatmmzjKwYEpkqov5wB-flNyYAg.TExEyosblUHIY8W_SNNYhC8tS5CnfSjO5OAN06_G-vEg.JPEG.gusdn1460/K-005.jpg?type=w740)
-Null
 <br><br><br>
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMTAx/MDAxNTAxNjUxMTE5MDA3.5soAJo56XzxtKZqFGgXwZRj293oRRZggLTOmWw4TU1Eg.-XGw1ALQtHhVHBaXQztyNIFtSfozQ-H7ggglD1jhIKsg.JPEG.gusdn1460/K-001.jpg?type=w740)
-Null
+걷기와 계단 오르내리기의 에너지 값이 비슷함을 파악했습니다. 에너지 값이 비슷한 상황에서 각각의 x,y,z 가속도 값의 변화량을 확인하기 위해 App 상에서 시각화 했습니다. 그림에 보이는 숫자들은 x,y,z 가속도 값의 표준편차입니다. 걷기의 x,z 표준편차는 크지만, 계단 오르내리기의 변화량은 적음을 확인하였고 이를 활용하여 두 동작을 구분했습니다. 
 <br><br><br>
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMzAg/MDAxNTAxNjQzNjAwODM0.pWWiXSGXhakRejnKdOqWBG6kfXDXfpPX8QtglQyU3qgg.C7mOqMxgm1T8GCfGDB1Z_9-2YC98adGEuhVjVYyRZXsg.JPEG.gusdn1460/K-007.jpg?type=w740)
