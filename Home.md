@@ -11,8 +11,6 @@
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMjEy/MDAxNTAxNjQwNTgzNzM2.L-vxTLvW-mLI8KcTthfisWC-DUFUiNjCdyW42CGqqlEg.CBZPmRXKgOszuWEKMiWDOYl390J6r8_13xN_eH7rEWsg.JPEG.gusdn1460/CdohIY1UAAQUiFA.jpg?type=w740)
 
-<br>
-
 ### FUNCTIONS
 1. 10초마다 사용자 모션 인식 
 2. View에서 운동 패턴을 시간별로 기록 
