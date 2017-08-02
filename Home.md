@@ -11,6 +11,8 @@
 
 ![](http://postfiles2.naver.net/MjAxNzA0MTdfOTYg/MDAxNDkyNDA5MDU2ODQw.v10lSjM-sdOI5FWNcJYx4cAcdtFQd0dyxfmIJ9KQ_qUg.kk7b7aHYfXgOxhdd4FNby9wtmSzlbIwnWlKbOXbkArIg.PNG.rmard/3333333333.PNG?type=w2)
 
+<br>
+
 ### FUNCTIONS
 1. 10초마다 사용자 모션 인식 
 2. View에서 운동 패턴을 시간별로 기록 
