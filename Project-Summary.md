@@ -9,10 +9,6 @@ Null
 Null
 <br><br><br>
 
-![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMTI1/MDAxNTAxNjQ5NDg1OTMw.9WUdm7Cr5QvLqylNMFlidslz8K3B5o5szGl_UwI99Mcg.zyYRW4H8rZeyI0djBqjIsEorzD6wDure4_JS1Ss-xywg.JPEG.gusdn1460/K-011.jpg?type=w740)
-Null
-<br><br><br>
-
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMjA0/MDAxNTAxNjQzNjAyMzgz.H1e3qdF8_9X__BDkaCatmmzjKwYEpkqov5wB-flNyYAg.TExEyosblUHIY8W_SNNYhC8tS5CnfSjO5OAN06_G-vEg.JPEG.gusdn1460/K-005.jpg?type=w740)
 Null
 <br><br><br>
