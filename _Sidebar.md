@@ -1,8 +1,8 @@
 # Motion Detection App Guide
 
-[Home](https://github.com/HyunwooYou/Social-Scheduler/wiki)
+[Home](https://github.com/HyunwooYou/Motion-Detection-App/wiki)
 
-[Project Summary](https://github.com/HyunwooYou/Social-Scheduler/wiki/Project-Summary)
+[Project Summary](https://github.com/HyunwooYou/Motion-Detection-App/wiki/Project-Summary)
 
-[Progress Procedure](https://github.com/HyunwooYou/Social-Scheduler/wiki/Progress-Procedure)
+[Progress Procedure](https://github.com/HyunwooYou/Motion-Detection-App/wiki/Progress-Procedure)
 
