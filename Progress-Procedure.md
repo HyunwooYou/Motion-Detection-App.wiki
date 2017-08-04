@@ -8,9 +8,7 @@ PPT 픽셀 사이즈
 
 ## Click the Start button 
 
-![]()
-<br>
-null
+![](http://cafefiles.naver.net/MjAxNzA4MDRfODIg/MDAxNTAxODMxMjgwMTI1.Yk9yE_QSNjUWB5WuqCM5jh1MH-rzzxSZhlSJZBPrUcgg.5etB4PaEyKEgxynwrUa48-I_Xz7x6gG7gHhYZiUCktMg.JPEG.gusdn1460/K-002.jpg)
 <br><br>
 
 ## Motion Detection Every 10 Seconds 
