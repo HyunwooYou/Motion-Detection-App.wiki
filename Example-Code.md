@@ -1,4 +1,4 @@
-# The mathematical formulas used in the application
+## The mathematical formulas used in the application
 
 ### 1. Inclination
 
