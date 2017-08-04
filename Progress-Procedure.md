@@ -6,7 +6,7 @@ PPT 픽셀 사이즈
 가로 1430 
 세로 750 
 
-## Click the START button 
+## Click the Start button 
 
 ![]()
 <br>
