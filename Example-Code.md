@@ -23,7 +23,7 @@
          }
 
          return inclination;
-     }
+      }
 
 ***
 ### 2. Standard Deviation
