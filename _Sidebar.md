@@ -1,6 +1,6 @@
 # Motion Detection App Guide
 
-[Home](https://github.com/HyunwooYou/Motion-Detection-App/wiki)
+[Introduction](https://github.com/HyunwooYou/Motion-Detection-App/wiki)
 
 [Project Summary](https://github.com/HyunwooYou/Motion-Detection-App/wiki/Project-Summary)
 
