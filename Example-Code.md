@@ -1,23 +1,33 @@
 # The mathematical formulas used in the application
 
 ***
-### 1. Member variables for authentication
+### 1. Inclination
 
-- Twitter 개발자 페이지에서 얻은 값을 설정합니다. 
+- Null
 
-      private static final String YOUR_API_KEY = "Consumer Key"; 
-      private static final String YOUR_API_SECRET = "Consumer Secret"; 
+     /**
+     * 기울기를 반환한다.
+     * @param prevX : 현재 X 값에서 -10을 한 값.
+     * @param prevY : 이전 에너지 값.
+     * @param currX : 이전 X 값에서 +10을 한 값.
+     * @param currY : 현재 에너지 값.
+     * @return 기울기.
+     */
+    private int getInclination(int prevX, int prevY, int currX, int currY) {
+        int inclination;
 
-      private static final String HOST = "http://localhost:9000";
-      private static final String CALLBACK_URL = "/twitter/callback"; 
-      //API End point
-      private static final String PROTECTED_RESOURCE_URL = "https://api.twitter.com/1.1/account/verify_credentials.json";
+        if((currX - prevX) != 0){ // ArithmeticException : divide by zero.
+            inclination = (int)(((float)(currY - prevY)/(float)(currX - prevX))*10);
+        }else{
+            inclination = 0;
+        }
+
+        return inclination;
+    }
 
 ***
-### 2. Execute authentication process to obtain access token.
-- OAuthService : 인증 프로세스에서 사용됩니다.
-- HttpServletRequest : 서버로의 요청시 사용됩니다. 
-- HttpServletResponse : 사용자에 대한 응답시 사용됩니다. 
+### 2. Standard Deviation
+- Null
 
       @RequestMapping(value ="/signin", method = RequestMethod.GET) 
       public void signin(HttpServletRequest request, HttpServletResponse response)throws IOException {
