@@ -1,4 +1,4 @@
-# INTRODUCTION
+# Introduction
 ### Algorithm Competition between Human and Machine 
 1. 통계학적 방법으로 휴대폰을 가지고 있는 사용자의 운동 상태를 파악 
     - 휴대폰 센서를 활용한 운동패턴 인식 
